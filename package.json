@@ -1,0 +1,10 @@
+{
+  "name": "due",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Due — track bills, tasks, and safe-to-spend",
+  "scripts": {
+    "start": "node server.js",
+    "build": "echo 'static export ready'"
+  }
+}
